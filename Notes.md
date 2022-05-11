@@ -11,4 +11,8 @@ Tutorial emphasized observable classes
 
 https://developer.apple.com/tutorials/app-dev-training/making-classes-observable 
 
+## Data management
 https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
+
+## Responding To Events
+https://developer.apple.com/tutorials/app-dev-training/responding-to-events
