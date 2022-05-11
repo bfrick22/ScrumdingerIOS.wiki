@@ -7,4 +7,8 @@
 Read up on this aspect https://developer.apple.com/tutorials/app-dev-training/passing-data-with-bindings
 
 ## Observable Classes
-Tutorial emphasized observable classes https://developer.apple.com/tutorials/app-dev-training/making-classes-observable
+Tutorial emphasized observable classes 
+
+https://developer.apple.com/tutorials/app-dev-training/making-classes-observable 
+
+https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app
