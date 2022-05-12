@@ -16,3 +16,6 @@ https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-ap
 
 ## Responding To Events
 https://developer.apple.com/tutorials/app-dev-training/responding-to-events
+
+## Scene Architecture
+https://developer.apple.com/tutorials/app-dev-training/responding-to-events
