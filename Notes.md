@@ -21,3 +21,17 @@ https://developer.apple.com/tutorials/app-dev-training/responding-to-events
 
 ## Scene Architecture
 https://developer.apple.com/tutorials/app-dev-training/responding-to-events
+
+## Scene Phases and Transitions
+During app execution, a scene can transition between three phases:
+
+* active — A scene is in the foreground, and the user can interact with it.
+* inactive — The scene is visible, but the system disabled interaction with the scene. For example, in multitasking mode, you can see your app’s panel alongside others, but it isn’t the active panel.
+* background — The app is running, but the scene isn’t visible in the UI. A scene enters this phase prior to app termination.
+
+## Events and State
+SwiftUI includes three modifiers that respond to view life cycle events:
+
+* onAppear(perform:) triggers actions any time the view appears on screen, even if it’s not the first time.
+* onDisappear(perform:) triggers actions when a view disappears from screen.
+* task(priority:_:) triggers actions that execute asynchronously when the view appears on screen.
