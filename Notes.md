@@ -35,3 +35,5 @@ SwiftUI includes three modifiers that respond to view life cycle events:
 * onAppear(perform:) triggers actions any time the view appears on screen, even if it’s not the first time.
 * onDisappear(perform:) triggers actions when a view disappears from screen.
 * task(priority:_:) triggers actions that execute asynchronously when the view appears on screen.
+
+Using these modifiers, you perform actions that change the state of your app when a view appears or disappears. Just as in a user-initiated event, SwiftUI manages the view hierarchy for you and responds to the state changes by updating the UI to reflect the updated state.
