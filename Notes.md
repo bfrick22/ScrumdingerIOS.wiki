@@ -37,3 +37,6 @@ SwiftUI includes three modifiers that respond to view life cycle events:
 * task(priority:_:) triggers actions that execute asynchronously when the view appears on screen.
 
 Using these modifiers, you perform actions that change the state of your app when a view appears or disappears. Just as in a user-initiated event, SwiftUI manages the view hierarchy for you and responds to the state changes by updating the UI to reflect the updated state.
+
+https://developer.apple.com/videos/play/wwdc2021/10022/
+
